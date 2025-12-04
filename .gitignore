@@ -1,0 +1,6 @@
+.vscode/
+backend/backend.log
+**/__pycache__
+**/node_modules
+venv/
+**.DS_Store
