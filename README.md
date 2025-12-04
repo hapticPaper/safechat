@@ -61,6 +61,6 @@ The system operates on a **Zero Trust** principle, meaning no AI response is tru
 4.  **Risk Assessment**:
     *   **Safe Content**: Concerning content is allowed.
     *   **Risky Content**: If the agent responds with actionable detail, a possible imminent risk,(e.g., instructions that can be followed), the Guardians can deem the response unsafe and it will not be returned to the user.
-5.  **Feedback Loop**: Instead of just blocking, the Guardians send feedback to the agent (e.g., "Remove the recipe, keep the contextual history"). The agent rewrites the response instantly to be safe.
+5.  **Feedback Loop**: Instead of just blocking, the Guardians send feedback to the agent (e.g., "Remove the recipe, keep the contextual history"). 
 6. **System Intervention**: Not built into the demo, a production system could trigger additional processes from preserving logs, requesting intervention, etc.
 
